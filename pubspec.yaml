@@ -1,0 +1,21 @@
+name: my_tempreader_app
+description: "تطبيق قراءة حرارة المحرك والسرعة وفحص ومسح أعطال OBD2 عبر Wi-Fi"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
